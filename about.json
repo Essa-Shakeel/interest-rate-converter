@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Converts a nominal rate at any compounding frequency to an effective annual rate (EAR)",
+    "Goes the other way: from an effective annual rate to every nominal compounding frequency",
+    "Shows periodic rates and the $10,000 one-year result for each frequency",
+    "Monthly payment rate for a Canadian semi-annual mortgage quote",
+    "Works with continuous compounding"
+  ],
+  "how": "Effective annual rate is `(1 + r/m)^m - 1` for a nominal rate `r` compounded `m` times a year, and `e^r - 1` for continuous compounding. The reverse is `m x ((1 + EAR)^(1/m) - 1)`. A semi-annual mortgage rate is converted to its monthly nominal equivalent the same way.",
+  "topics": ["interest-rates", "compounding", "mortgages"]
+}

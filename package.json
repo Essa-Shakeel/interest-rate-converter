@@ -1,0 +1,14 @@
+{
+  "name": "interest-rate-converter",
+  "version": "1.0.0",
+  "description": "APR, APY, EAR and Canadian semi-annual mortgage rates: convert between any of them.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/interest-rate-converter/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}
